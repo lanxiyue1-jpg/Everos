@@ -1,0 +1,32 @@
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode / macOS local state
+DerivedData/
+*.xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Local builds and packaged apps
+build/
+*.app/
+*.dSYM/
+
+# Local EverOS/runtime configuration
+.env
+.env.*
+!.env.example
+memory-brain.json
+backups/
+
+# Generated project memory context
+.codex/everos-memory.md
+.codex/memory-brain.md
+.codex/memory-brain.json
+
+# Visual audit artifacts are useful locally but too heavy for source control.
+audits/
